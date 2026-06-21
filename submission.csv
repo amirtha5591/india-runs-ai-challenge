@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0081846,1,94.6,Lead AI Engineer with 6.7 yrs; 8 AI core skills; response rate 0.73.
+CAND_0046525,2,92.6,Senior Machine Learning Engineer with 6.1 yrs; 7 AI core skills; response rate 0.88.
+CAND_0049896,3,88.6,Search Engineer with 7.3 yrs; 8 AI core skills; response rate 0.43.
+CAND_0037883,4,88.4,Mechanical Engineer with 6.6 yrs; 7 AI core skills; response rate 0.67.
+CAND_0026316,5,87.6,Customer Support with 5.3 yrs; 8 AI core skills; response rate 0.63.
+CAND_0052682,6,87.6,NLP Engineer with 6.6 yrs; 7 AI core skills; response rate 0.88.
+CAND_0039905,7,87.2,Content Writer with 6.8 yrs; 7 AI core skills; response rate 0.61.
+CAND_0070398,8,87.0,Machine Learning Engineer with 7.2 yrs; 7 AI core skills; response rate 0.60.
+CAND_0044883,9,86.8,AI Engineer with 6.3 yrs; 7 AI core skills; response rate 0.84.
+CAND_0089381,10,86.2,Computer Vision Engineer with 6.0 yrs; 6 AI core skills; response rate 0.81.
+CAND_0002025,11,86.0,Senior AI Engineer with 5.9 yrs; 7 AI core skills; response rate 0.80.
+CAND_0086022,12,86.0,Senior Applied Scientist with 5.3 yrs; 7 AI core skills; response rate 0.55.
+CAND_0052335,13,85.8,Applied ML Engineer with 6.4 yrs; 6 AI core skills; response rate 0.79.
+CAND_0050454,14,85.4,AI Engineer with 6.8 yrs; 6 AI core skills; response rate 0.77.
+CAND_0017495,15,84.8,Operations Manager with 8.9 yrs; 7 AI core skills; response rate 0.49.
+CAND_0058688,16,84.8,AI Engineer with 6.7 yrs; 6 AI core skills; response rate 0.74.
+CAND_0067453,17,84.8,Content Writer with 5.8 yrs; 6 AI core skills; response rate 0.74.
+CAND_0087167,18,84.6,Civil Engineer with 6.0 yrs; 8 AI core skills; response rate 0.48.
+CAND_0075469,19,84.4,Customer Support with 5.4 yrs; 7 AI core skills; response rate 0.72.
+CAND_0077219,20,84.2,Project Manager with 5.4 yrs; 7 AI core skills; response rate 0.71.
+CAND_0014631,21,84.0,Customer Support with 8.5 yrs; 6 AI core skills; response rate 0.70.
+CAND_0052994,22,84.0,HR Manager with 6.6 yrs; 7 AI core skills; response rate 0.70.
+CAND_0077337,23,84.0,Staff Machine Learning Engineer with 7.0 yrs; 5 AI core skills; response rate 0.95.
+CAND_0011687,24,82.8,Senior NLP Engineer with 7.8 yrs; 6 AI core skills; response rate 0.89.
+CAND_0077956,25,82.6,Computer Vision Engineer with 6.4 yrs; 5 AI core skills; response rate 0.88.
+CAND_0055905,26,82.4,Senior Machine Learning Engineer with 8.1 yrs; 6 AI core skills; response rate 0.87.
+CAND_0058517,27,82.2,Computer Vision Engineer with 5.1 yrs; 8 AI core skills; response rate 0.36.
+CAND_0026942,28,81.8,Junior ML Engineer with 6.0 yrs; 5 AI core skills; response rate 0.84.
+CAND_0007496,29,81.6,Graphic Designer with 8.9 yrs; 6 AI core skills; response rate 0.58.
+CAND_0026716,30,81.4,Computer Vision Engineer with 5.6 yrs; 5 AI core skills; response rate 0.82.
+CAND_0060624,31,81.4,HR Manager with 6.1 yrs; 7 AI core skills; response rate 0.57.
+CAND_0072547,32,81.2,Senior Software Engineer (ML) with 5.1 yrs; 6 AI core skills; response rate 0.81.
+CAND_0007567,33,81.0,AI Specialist with 6.1 yrs; 5 AI core skills; response rate 0.80.
+CAND_0096655,34,81.0,Junior ML Engineer with 5.9 yrs; 5 AI core skills; response rate 0.80.
+CAND_0061819,35,80.8,Junior ML Engineer with 5.0 yrs; 5 AI core skills; response rate 0.79.
+CAND_0030468,36,80.6,Senior Applied Scientist with 5.4 yrs; 5 AI core skills; response rate 0.78.
+CAND_0064780,37,80.6,Project Manager with 7.0 yrs; 7 AI core skills; response rate 0.28.
+CAND_0014320,38,80.4,Customer Support with 5.2 yrs; 7 AI core skills; response rate 0.77.
+CAND_0034369,39,80.4,Project Manager with 6.4 yrs; 7 AI core skills; response rate 0.52.
+CAND_0040200,40,80.4,AI Research Engineer with 5.5 yrs; 6 AI core skills; response rate 0.52.
+CAND_0026791,41,80.2,Content Writer with 5.7 yrs; 6 AI core skills; response rate 0.51.
+CAND_0033991,42,80.2,Mechanical Engineer with 7.5 yrs; 6 AI core skills; response rate 0.76.
+CAND_0066376,43,80.2,Applied ML Engineer with 5.7 yrs; 7 AI core skills; response rate 0.51.
+CAND_0074425,44,80.2,Project Manager with 5.5 yrs; 7 AI core skills; response rate 0.26.
+CAND_0099288,45,80.2,Content Writer with 7.4 yrs; 7 AI core skills; response rate 0.51.
+CAND_0004196,46,80.0,HR Manager with 7.2 yrs; 5 AI core skills; response rate 0.75.
+CAND_0059017,47,80.0,AI Research Engineer with 6.8 yrs; 5 AI core skills; response rate 0.75.
+CAND_0059795,48,80.0,Senior Software Engineer (ML) with 5.6 yrs; 5 AI core skills; response rate 0.75.
+CAND_0071853,49,80.0,Mechanical Engineer with 8.8 yrs; 7 AI core skills; response rate 0.50.
+CAND_0027450,50,79.8,Civil Engineer with 7.5 yrs; 6 AI core skills; response rate 0.74.
+CAND_0052100,51,79.8,Civil Engineer with 6.8 yrs; 7 AI core skills; response rate 0.49.
+CAND_0092331,52,79.8,Project Manager with 8.9 yrs; 6 AI core skills; response rate 0.74.
+CAND_0098347,53,79.8,Graphic Designer with 5.2 yrs; 6 AI core skills; response rate 0.49.
+CAND_0036212,54,79.6,Marketing Manager with 9.0 yrs; 6 AI core skills; response rate 0.73.
+CAND_0056114,55,79.6,Operations Manager with 6.3 yrs; 6 AI core skills; response rate 0.73.
+CAND_0056331,56,79.6,Business Analyst with 6.5 yrs; 6 AI core skills; response rate 0.48.
+CAND_0000932,57,79.4,Operations Manager with 6.9 yrs; 6 AI core skills; response rate 0.72.
+CAND_0010202,58,79.4,Accountant with 7.8 yrs; 6 AI core skills; response rate 0.72.
+CAND_0016163,59,79.4,Applied ML Engineer with 6.7 yrs; 6 AI core skills; response rate 0.72.
+CAND_0017960,60,79.4,Recommendation Systems Engineer with 7.7 yrs; 5 AI core skills; response rate 0.72.
+CAND_0022748,61,79.2,Customer Support with 5.7 yrs; 6 AI core skills; response rate 0.71.
+CAND_0016881,62,79.0,Senior Software Engineer with 6.6 yrs; 5 AI core skills; response rate 0.70.
+CAND_0065153,63,79.0,Operations Manager with 5.6 yrs; 6 AI core skills; response rate 0.70.
+CAND_0079322,64,79.0,Civil Engineer with 8.9 yrs; 6 AI core skills; response rate 0.70.
+CAND_0011383,65,78.8,Mechanical Engineer with 6.6 yrs; 6 AI core skills; response rate 0.69.
+CAND_0024526,66,78.8,Sales Executive with 5.2 yrs; 6 AI core skills; response rate 0.69.
+CAND_0029135,67,78.8,AI Specialist with 5.8 yrs; 5 AI core skills; response rate 0.69.
+CAND_0036394,68,78.8,Sales Executive with 5.5 yrs; 6 AI core skills; response rate 0.69.
+CAND_0051889,69,78.8,Sales Executive with 8.6 yrs; 5 AI core skills; response rate 0.69.
+CAND_0076526,70,78.8,Customer Support with 7.0 yrs; 6 AI core skills; response rate 0.69.
+CAND_0081602,71,78.8,Operations Manager with 8.9 yrs; 5 AI core skills; response rate 0.69.
+CAND_0090300,72,78.8,AI Research Engineer with 5.3 yrs; 4 AI core skills; response rate 0.94.
+CAND_0090376,73,78.8,Operations Manager with 5.4 yrs; 5 AI core skills; response rate 0.69.
+CAND_0016440,74,78.6,Civil Engineer with 7.6 yrs; 6 AI core skills; response rate 0.68.
+CAND_0056037,75,78.6,Customer Support with 5.6 yrs; 6 AI core skills; response rate 0.43.
+CAND_0094943,76,78.6,HR Manager with 5.2 yrs; 7 AI core skills; response rate 0.68.
+CAND_0000671,77,78.4,Project Manager with 5.2 yrs; 8 AI core skills; response rate 0.42.
+CAND_0049757,78,78.4,Business Analyst with 7.8 yrs; 5 AI core skills; response rate 0.67.
+CAND_0057736,79,78.4,Computer Vision Engineer with 6.2 yrs; 4 AI core skills; response rate 0.92.
+CAND_0064888,80,78.4,ML Engineer with 5.8 yrs; 4 AI core skills; response rate 0.92.
+CAND_0093763,81,78.4,Senior Software Engineer (ML) with 5.0 yrs; 4 AI core skills; response rate 0.92.
+CAND_0000031,82,78.2,Recommendation Systems Engineer with 6.0 yrs; 4 AI core skills; response rate 0.91.
+CAND_0054354,83,78.2,Operations Manager with 7.4 yrs; 7 AI core skills; response rate 0.41.
+CAND_0056356,84,78.2,Graphic Designer with 6.2 yrs; 7 AI core skills; response rate 0.16.
+CAND_0081686,85,78.2,Search Engineer with 6.0 yrs; 6 AI core skills; response rate 0.91.
+CAND_0004733,86,78.0,Sales Executive with 5.6 yrs; 6 AI core skills; response rate 0.40.
+CAND_0012510,87,78.0,Marketing Manager with 8.6 yrs; 6 AI core skills; response rate 0.65.
+CAND_0015578,88,78.0,AI Engineer with 5.4 yrs; 5 AI core skills; response rate 0.65.
+CAND_0020524,89,78.0,Civil Engineer with 8.4 yrs; 6 AI core skills; response rate 0.65.
+CAND_0027061,90,78.0,Project Manager with 7.3 yrs; 6 AI core skills; response rate 0.65.
+CAND_0050226,91,78.0,Project Manager with 6.2 yrs; 6 AI core skills; response rate 0.65.
+CAND_0001776,92,77.6,Graphic Designer with 5.1 yrs; 6 AI core skills; response rate 0.63.
+CAND_0003057,93,77.6,Accountant with 7.8 yrs; 5 AI core skills; response rate 0.63.
+CAND_0006557,94,77.6,NLP Engineer with 7.9 yrs; 5 AI core skills; response rate 0.63.
+CAND_0034671,95,77.6,Marketing Manager with 8.4 yrs; 6 AI core skills; response rate 0.63.
+CAND_0046778,96,77.6,Project Manager with 7.8 yrs; 7 AI core skills; response rate 0.63.
+CAND_0056302,97,77.6,Mechanical Engineer with 7.8 yrs; 7 AI core skills; response rate 0.63.
+CAND_0066999,98,77.6,Recommendation Systems Engineer with 5.9 yrs; 5 AI core skills; response rate 0.63.
+CAND_0070980,99,77.6,Mechanical Engineer with 5.0 yrs; 5 AI core skills; response rate 0.63.
+CAND_0077776,100,77.6,Civil Engineer with 5.3 yrs; 6 AI core skills; response rate 0.63.
